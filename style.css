@@ -258,87 +258,166 @@ label.chk input{width:20px;height:20px;flex:none;accent-color:var(--acc2)}
 .mv2 .x:disabled{opacity:.3}
 .zrow{display:grid;gap:6px;margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:10px}
 /* ===== Theme: Brutal grid ===== */
-html[data-theme=brutal]{--ink:#111;--ink2:#3a3a3a;--ink3:#6b6b6b;--line:#111;--bg:#f4f1ea;--soft:#ffffff;--soft2:#ebe5d8;--acc:#111;--acc2:#2f5bff;--accsoft:#e3e9ff;--pink:#ff5a5a;--ok:#0b6b3a;--oksoft:#d8f7e3;--serif:"Archivo Black","Arial Black",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif;--r:0px;--y:#ffd400;--blue:#2f5bff;--sh:3px 3px 0 #111}
-html[data-theme=brutal],html[data-theme=brutal] body{background:var(--bg)}
-html[data-theme=brutal] :is(.pc,.card,.st,.kpi>div,.again,.custom,.pinfo,.refbox,.rev,.gal,.ph,.prev,.line,.sum,.seg label,.th,.cbi,.cbi .ci,.zrow,.tiers span,.offer,.today,.hero,.combo,.qty button,.x,.wish,.badge,.tag,.chip,.hbtn,.btn,input,select,textarea,.sheet,.toast,.alert,.meter,.cnt,.fonts button,.sw button,.gnav,.pc .im,.rev img,.pt,.qr,.code,.dot,#busy,.fwa){border-radius:0!important}
-html[data-theme=brutal] h1,html[data-theme=brutal] h2,html[data-theme=brutal] h3,html[data-theme=brutal] h4{font-weight:400;letter-spacing:.01em}
-html[data-theme=brutal] header{background:var(--bg);backdrop-filter:none;border-bottom:2.5px solid #111}
-html[data-theme=brutal] .wm{font-size:21px;text-transform:uppercase;letter-spacing:.02em}
-html[data-theme=brutal] .wm span{color:#111;background:var(--y);padding:0 5px;margin-left:2px;border:2px solid #111}
-html[data-theme=brutal] .hbtn{border:2px solid #111;background:#fff;box-shadow:2px 2px 0 #111;font-weight:700}
-html[data-theme=brutal] .dot{background:var(--pink);color:#111;border:2px solid #111}
-html[data-theme=brutal] .hero{background:var(--blue);border:2.5px solid #111;box-shadow:6px 6px 0 #111;margin:18px 6px 16px 0}
-html[data-theme=brutal] .hero small,html[data-theme=brutal] .hero p{color:#fff}
-html[data-theme=brutal] .hero small{display:inline-block;background:#111;color:var(--y);padding:3px 8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-html[data-theme=brutal] .hero h1{color:#fff;text-transform:uppercase;line-height:1.02;text-shadow:3px 3px 0 #111}
-html[data-theme=brutal] .hero .pic{border-left:2.5px solid #111}
-html[data-theme=brutal] .btn{background:var(--y);color:#111;border:2px solid #111;box-shadow:var(--sh);font-weight:800;transition:transform .08s,box-shadow .08s}
-html[data-theme=brutal] .btn:active{transform:translate(3px,3px);box-shadow:none}
-html[data-theme=brutal] .btn.ghost{background:#fff;color:#111}
-html[data-theme=brutal] .btn.soft{background:var(--accsoft);color:#111}
-html[data-theme=brutal] .btn.wa{background:#25d366;color:#111}
-html[data-theme=brutal] .btn.red{background:var(--pink);color:#111}
-html[data-theme=brutal] .btn.pink{background:#ff8fd8;color:#111}
-html[data-theme=brutal] input,html[data-theme=brutal] select,html[data-theme=brutal] textarea{border:2px solid #111;background:#fff}
-html[data-theme=brutal] input:focus,html[data-theme=brutal] select:focus,html[data-theme=brutal] textarea:focus{border-color:#111;box-shadow:3px 3px 0 var(--blue)}
-html[data-theme=brutal] label{color:#111;font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.06em}
-html[data-theme=brutal] label.chk{text-transform:none;font-size:14px;letter-spacing:0;font-weight:500}
-html[data-theme=brutal] .trust{border-top:2.5px solid #111;border-bottom:2.5px solid #111;background:var(--y);padding:9px 12px;margin:0 -16px;color:#111}
-html[data-theme=brutal] .sec h2{text-transform:uppercase;font-size:22px}
-html[data-theme=brutal] .chip{border:2px solid #111;background:#fff;color:#111;font-weight:700}
-html[data-theme=brutal] .chip.on{background:#111;color:var(--y);border-color:#111}
-html[data-theme=brutal] .pc{background:#fff;border:2.5px solid #111;box-shadow:4px 4px 0 #111}
-html[data-theme=brutal] .pc .im{background:var(--soft2);border-bottom:2.5px solid #111}
-html[data-theme=brutal] .pc h3{font-family:var(--sans);font-weight:800;font-size:14px}
-html[data-theme=brutal] .pr{color:#111;font-weight:800}
-html[data-theme=brutal] .pr s{color:var(--ink3)}
-html[data-theme=brutal] .tag{border:2px solid #111;background:#fff;color:#111;font-weight:800;text-transform:uppercase;font-size:10.5px}
-html[data-theme=brutal] .tag.Sale{background:var(--pink)}
-html[data-theme=brutal] .tag.Bestseller{background:var(--y)}
-html[data-theme=brutal] .tag.New,html[data-theme=brutal] .tag.Combo{background:#7ef0b0}
-html[data-theme=brutal] .cnt{border:2px solid #111;background:#fff;color:#111}
-html[data-theme=brutal] .wish{border:2px solid #111;background:#fff;color:#111}
-html[data-theme=brutal] .wish.on{background:var(--pink);color:#111}
-html[data-theme=brutal] .offer{background:#111;color:var(--y);border:2.5px solid #111;box-shadow:4px 4px 0 var(--pink)}
-html[data-theme=brutal] .offer span{color:#fff}
-html[data-theme=brutal] .combo{background:var(--y);color:#111;border:2.5px dashed #111;box-shadow:4px 4px 0 #111}
-html[data-theme=brutal] .again,html[data-theme=brutal] .custom{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
-html[data-theme=brutal] .custom{background:#ffd6f2}
-html[data-theme=brutal] .rev{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
-html[data-theme=brutal] .pinfo,html[data-theme=brutal] .refbox{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff;color:#111}
-html[data-theme=brutal] .refbox{background:var(--accsoft)}
-html[data-theme=brutal] .refbox .code{border:2px solid #111;background:var(--y);color:#111}
-html[data-theme=brutal] footer{border-top:2.5px solid #111;margin-top:30px}
-html[data-theme=brutal] .fwa{border:2.5px solid #111;box-shadow:3px 3px 0 #111}
-html[data-theme=brutal] .bar{background:var(--bg);border-top:2.5px solid #111}
-html[data-theme=brutal] .sheet{border:2.5px solid #111;border-bottom:0;background:var(--bg)}
-html[data-theme=brutal] .x{border:2px solid #111;background:#fff;color:#111}
-html[data-theme=brutal] .gal,html[data-theme=brutal] .ph,html[data-theme=brutal] .prev{border:2.5px solid #111;background:#fff}
-html[data-theme=brutal] .gnav{border:2px solid #111;background:#fff;color:#111}
-html[data-theme=brutal] .sw button{border:2px solid #111}
-html[data-theme=brutal] .sw button.on{box-shadow:3px 3px 0 #111;outline:none}
-html[data-theme=brutal] .fonts button{border:2px solid #111}
-html[data-theme=brutal] .fonts button.on{background:var(--y);color:#111;box-shadow:3px 3px 0 #111}
-html[data-theme=brutal] .qty button{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .seg label{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .seg label:has(input:checked){background:var(--y);box-shadow:3px 3px 0 #111}
-html[data-theme=brutal] .sum{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .line{border-bottom:2px solid #111}
-html[data-theme=brutal] .tiers span{border:2px solid #111;background:#7ef0b0;color:#111}
-html[data-theme=brutal] .cbi{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .cbi.on{background:var(--y);box-shadow:3px 3px 0 #111}
-html[data-theme=brutal] .card{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
-html[data-theme=brutal] .card.new{background:#fff6c2}
-html[data-theme=brutal] .st,html[data-theme=brutal] .kpi>div{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .today{background:var(--blue);border:2.5px solid #111;box-shadow:5px 5px 0 #111}
-html[data-theme=brutal] .today .kpi>div{background:#fff;color:#111}
-html[data-theme=brutal] .today .kpi span{color:#3a3a3a}
-html[data-theme=brutal] .today .kpi b{color:#111}
-html[data-theme=brutal] .today .th2 .mut{color:#fff}
-html[data-theme=brutal] .badge{border:1.5px solid #111;font-weight:800}
-html[data-theme=brutal] .alert{border:2px solid #111}
-html[data-theme=brutal] .toast{border:2px solid #111;background:#111;color:var(--y);box-shadow:3px 3px 0 var(--pink)}
-html[data-theme=brutal] .steps li.done i,html[data-theme=brutal] .steps li.now i{background:var(--blue);border-color:#111}
-html[data-theme=brutal] .steps i{border:2px solid #111;border-radius:0}
-html[data-theme=brutal] .meter{border:2px solid #111;background:#fff}
-html[data-theme=brutal] .sum{padding:10px 12px}
+html:is([data-theme=brutal],[data-theme=pop]){--ink:#111;--ink2:#3a3a3a;--ink3:#6b6b6b;--line:#111;--bg:#f4f1ea;--soft:#ffffff;--soft2:#ebe5d8;--acc:#111;--acc2:#2f5bff;--accsoft:#e3e9ff;--pink:#ff5a5a;--ok:#0b6b3a;--oksoft:#d8f7e3;--serif:"Archivo Black","Arial Black",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif;--r:0px;--y:#ffd400;--blue:#2f5bff;--sh:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]),html:is([data-theme=brutal],[data-theme=pop]) body{background:var(--bg)}
+html:is([data-theme=brutal],[data-theme=pop]) :is(.pc,.card,.st,.kpi>div,.again,.custom,.pinfo,.refbox,.rev,.gal,.ph,.prev,.line,.sum,.seg label,.th,.cbi,.cbi .ci,.zrow,.tiers span,.offer,.today,.hero,.combo,.qty button,.x,.wish,.badge,.tag,.chip,.hbtn,.btn,input,select,textarea,.sheet,.toast,.alert,.meter,.cnt,.fonts button,.sw button,.gnav,.pc .im,.rev img,.pt,.qr,.code,.dot,#busy,.fwa){border-radius:0!important}
+html:is([data-theme=brutal],[data-theme=pop]) h1,html:is([data-theme=brutal],[data-theme=pop]) h2,html:is([data-theme=brutal],[data-theme=pop]) h3,html:is([data-theme=brutal],[data-theme=pop]) h4{font-weight:400;letter-spacing:.01em}
+html:is([data-theme=brutal],[data-theme=pop]) header{background:var(--bg);backdrop-filter:none;border-bottom:2.5px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .wm{font-size:21px;text-transform:uppercase;letter-spacing:.02em}
+html:is([data-theme=brutal],[data-theme=pop]) .wm span{color:#111;background:var(--y);padding:0 5px;margin-left:2px;border:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .hbtn{border:2px solid #111;background:#fff;box-shadow:2px 2px 0 #111;font-weight:700}
+html:is([data-theme=brutal],[data-theme=pop]) .dot{background:var(--pink);color:#111;border:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .hero{background:var(--blue);border:2.5px solid #111;box-shadow:6px 6px 0 #111;margin:18px 6px 16px 0}
+html:is([data-theme=brutal],[data-theme=pop]) .hero small,html:is([data-theme=brutal],[data-theme=pop]) .hero p{color:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .hero small{display:inline-block;background:#111;color:var(--y);padding:3px 8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+html:is([data-theme=brutal],[data-theme=pop]) .hero h1{color:#fff;text-transform:uppercase;line-height:1.02;text-shadow:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .hero .pic{border-left:2.5px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .btn{background:var(--y);color:#111;border:2px solid #111;box-shadow:var(--sh);font-weight:800;transition:transform .08s,box-shadow .08s}
+html:is([data-theme=brutal],[data-theme=pop]) .btn:active{transform:translate(3px,3px);box-shadow:none}
+html:is([data-theme=brutal],[data-theme=pop]) .btn.ghost{background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .btn.soft{background:var(--accsoft);color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .btn.wa{background:#25d366;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .btn.red{background:var(--pink);color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .btn.pink{background:#ff8fd8;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) input,html:is([data-theme=brutal],[data-theme=pop]) select,html:is([data-theme=brutal],[data-theme=pop]) textarea{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) input:focus,html:is([data-theme=brutal],[data-theme=pop]) select:focus,html:is([data-theme=brutal],[data-theme=pop]) textarea:focus{border-color:#111;box-shadow:3px 3px 0 var(--blue)}
+html:is([data-theme=brutal],[data-theme=pop]) label{color:#111;font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.06em}
+html:is([data-theme=brutal],[data-theme=pop]) label.chk{text-transform:none;font-size:14px;letter-spacing:0;font-weight:500}
+html:is([data-theme=brutal],[data-theme=pop]) .trust{border-top:2.5px solid #111;border-bottom:2.5px solid #111;background:var(--y);padding:9px 12px;margin:0 -16px;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .sec h2{text-transform:uppercase;font-size:22px}
+html:is([data-theme=brutal],[data-theme=pop]) .chip{border:2px solid #111;background:#fff;color:#111;font-weight:700}
+html:is([data-theme=brutal],[data-theme=pop]) .chip.on{background:#111;color:var(--y);border-color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .pc{background:#fff;border:2.5px solid #111;box-shadow:4px 4px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .pc .im{background:var(--soft2);border-bottom:2.5px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .pc h3{font-family:var(--sans);font-weight:800;font-size:14px}
+html:is([data-theme=brutal],[data-theme=pop]) .pr{color:#111;font-weight:800}
+html:is([data-theme=brutal],[data-theme=pop]) .pr s{color:var(--ink3)}
+html:is([data-theme=brutal],[data-theme=pop]) .tag{border:2px solid #111;background:#fff;color:#111;font-weight:800;text-transform:uppercase;font-size:10.5px}
+html:is([data-theme=brutal],[data-theme=pop]) .tag.Sale{background:var(--pink)}
+html:is([data-theme=brutal],[data-theme=pop]) .tag.Bestseller{background:var(--y)}
+html:is([data-theme=brutal],[data-theme=pop]) .tag.New,html:is([data-theme=brutal],[data-theme=pop]) .tag.Combo{background:#7ef0b0}
+html:is([data-theme=brutal],[data-theme=pop]) .cnt{border:2px solid #111;background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .wish{border:2px solid #111;background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .wish.on{background:var(--pink);color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .offer{background:#111;color:var(--y);border:2.5px solid #111;box-shadow:4px 4px 0 var(--pink)}
+html:is([data-theme=brutal],[data-theme=pop]) .offer span{color:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .combo{background:var(--y);color:#111;border:2.5px dashed #111;box-shadow:4px 4px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .again,html:is([data-theme=brutal],[data-theme=pop]) .custom{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .custom{background:#ffd6f2}
+html:is([data-theme=brutal],[data-theme=pop]) .rev{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .pinfo,html:is([data-theme=brutal],[data-theme=pop]) .refbox{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .refbox{background:var(--accsoft)}
+html:is([data-theme=brutal],[data-theme=pop]) .refbox .code{border:2px solid #111;background:var(--y);color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) footer{border-top:2.5px solid #111;margin-top:30px}
+html:is([data-theme=brutal],[data-theme=pop]) .fwa{border:2.5px solid #111;box-shadow:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .bar{background:var(--bg);border-top:2.5px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .sheet{border:2.5px solid #111;border-bottom:0;background:var(--bg)}
+html:is([data-theme=brutal],[data-theme=pop]) .x{border:2px solid #111;background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .gal,html:is([data-theme=brutal],[data-theme=pop]) .ph,html:is([data-theme=brutal],[data-theme=pop]) .prev{border:2.5px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .gnav{border:2px solid #111;background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .sw button{border:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .sw button.on{box-shadow:3px 3px 0 #111;outline:none}
+html:is([data-theme=brutal],[data-theme=pop]) .fonts button{border:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .fonts button.on{background:var(--y);color:#111;box-shadow:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .qty button{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .seg label{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .seg label:has(input:checked){background:var(--y);box-shadow:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .sum{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .line{border-bottom:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .tiers span{border:2px solid #111;background:#7ef0b0;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .cbi{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .cbi.on{background:var(--y);box-shadow:3px 3px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .card{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .card.new{background:#fff6c2}
+html:is([data-theme=brutal],[data-theme=pop]) .st,html:is([data-theme=brutal],[data-theme=pop]) .kpi>div{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .today{background:var(--blue);border:2.5px solid #111;box-shadow:5px 5px 0 #111}
+html:is([data-theme=brutal],[data-theme=pop]) .today .kpi>div{background:#fff;color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .today .kpi span{color:#3a3a3a}
+html:is([data-theme=brutal],[data-theme=pop]) .today .kpi b{color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .today .th2 .mut{color:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .badge{border:1.5px solid #111;font-weight:800}
+html:is([data-theme=brutal],[data-theme=pop]) .alert{border:2px solid #111}
+html:is([data-theme=brutal],[data-theme=pop]) .toast{border:2px solid #111;background:#111;color:var(--y);box-shadow:3px 3px 0 var(--pink)}
+html:is([data-theme=brutal],[data-theme=pop]) .steps li.done i,html:is([data-theme=brutal],[data-theme=pop]) .steps li.now i{background:var(--blue);border-color:#111}
+html:is([data-theme=brutal],[data-theme=pop]) .steps i{border:2px solid #111;border-radius:0}
+html:is([data-theme=brutal],[data-theme=pop]) .meter{border:2px solid #111;background:#fff}
+html:is([data-theme=brutal],[data-theme=pop]) .sum{padding:10px 12px}
+/* ===== Theme: Brutal pop ===== */
+html[data-theme=pop]{--bg:#fff7fb;--y:#ffe14d;--blue:#7cf7b2;--pink:#ff4fd8;--accsoft:#efe5ff;--soft2:#f3e8ff;--serif:"Bungee","Archivo Black",Impact,sans-serif}
+html[data-theme=pop] .wm span{background:var(--pink)}
+html[data-theme=pop] .hero h1{color:#111;text-shadow:3px 3px 0 #fff}
+html[data-theme=pop] .hero p{color:#111}
+html[data-theme=pop] .hero small{background:#111;color:var(--blue)}
+html[data-theme=pop] .btn{background:var(--pink)}
+html[data-theme=pop] .btn.ghost{background:#fff}
+html[data-theme=pop] .hero .btn{background:var(--y)}
+html[data-theme=pop] .chip.on{color:var(--blue)}
+html[data-theme=pop] .trust{background:#8a5cff;color:#fff}
+html[data-theme=pop] .today{background:#8a5cff}
+html[data-theme=pop] .offer{box-shadow:4px 4px 0 var(--blue)}
+html[data-theme=pop] .custom{background:#e9ddff}
+html[data-theme=pop] .combo{background:var(--blue)}
+html[data-theme=pop] .toast{color:var(--blue);box-shadow:3px 3px 0 var(--pink)}
+html[data-theme=pop] .sec h2{font-size:20px}
+
+/* ===== Theme: Liquid glass ===== */
+html[data-theme=glass]{--ink:#0f1326;--ink2:#4f5673;--ink3:#7a80a0;--line:rgba(255,255,255,.8);--bg:#e4e9f5;--soft:rgba(255,255,255,.45);--soft2:rgba(255,255,255,.3);--acc:rgba(15,19,38,.9);--acc2:#3346d3;--accsoft:rgba(51,70,211,.12);--pink:#e5508a;--serif:"Outfit",system-ui,sans-serif;--sans:"Outfit",system-ui,sans-serif;--r:22px}
+html[data-theme=glass] body{background:radial-gradient(circle at 8% 8%,#9db0ff 0,transparent 30%),radial-gradient(circle at 96% 28%,#ffb1cf 0,transparent 28%),radial-gradient(circle at 25% 70%,#8fe9d6 0,transparent 32%),radial-gradient(circle at 92% 88%,#ffd9a0 0,transparent 26%),#e4e9f5;background-attachment:fixed}
+html[data-theme=glass] :is(.pc,.card,.again,.custom,.pinfo,.rev,.hero,.st,.kpi>div,.sum,.combo,.refbox,input,select,textarea,.chip,.btn.ghost,.x,.qty button,.hbtn,.seg label,.cbi,.wish,.gnav,.prev,.ph){background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 10px 30px -16px rgba(30,40,90,.35)}
+html[data-theme=glass] header{background:rgba(255,255,255,.35);border-bottom:1px solid rgba(255,255,255,.7)}
+html[data-theme=glass] .wm{font-weight:800;letter-spacing:-.01em}
+html[data-theme=glass] .wm span{color:var(--acc2)}
+html[data-theme=glass] h1,html[data-theme=glass] h2,html[data-theme=glass] h3,html[data-theme=glass] h4{font-weight:700;letter-spacing:-.01em}
+html[data-theme=glass] .hero{border-radius:28px}
+html[data-theme=glass] .hero h1{font-weight:800}
+html[data-theme=glass] .hero small{color:var(--acc2);font-weight:700}
+html[data-theme=glass] .btn{border-radius:999px;background:rgba(15,19,38,.9);color:#fff}
+html[data-theme=glass] .btn.ghost,html[data-theme=glass] .btn.soft{color:var(--ink)}
+html[data-theme=glass] .btn.wa{background:#128c4a;color:#fff}
+html[data-theme=glass] .chip.on{background:rgba(15,19,38,.9);color:#fff;border-color:transparent}
+html[data-theme=glass] .pc .im{background:rgba(255,255,255,.35)}
+html[data-theme=glass] .tag{background:rgba(15,19,38,.85);border-radius:999px}
+html[data-theme=glass] input,html[data-theme=glass] select,html[data-theme=glass] textarea{border-radius:14px}
+html[data-theme=glass] .sheet{background:rgba(244,246,252,.82);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px)}
+html[data-theme=glass] .bar{background:linear-gradient(180deg,rgba(228,233,245,0),rgba(228,233,245,.92) 40%)}
+html[data-theme=glass] .today,html[data-theme=glass] .offer,html[data-theme=glass] .toast{background:rgba(15,19,38,.82);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+html[data-theme=glass] .today .kpi>div{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2);box-shadow:none}
+html[data-theme=glass] .trust b{color:var(--acc2)}
+
+/* ===== Theme: Bento pro ===== */
+html[data-theme=bento]{--ink:#1d1d1f;--ink2:#6e6e73;--ink3:#8e8e93;--line:#e5e5ea;--bg:#f5f5f7;--soft:#ffffff;--soft2:#ececf0;--acc:#1d1d1f;--acc2:#ff6b3d;--accsoft:#fff0ea;--pink:#ff6b3d;--serif:"Bricolage Grotesque","Inter",sans-serif;--r:22px}
+html[data-theme=bento] header{background:rgba(245,245,247,.85);border-bottom:0}
+html[data-theme=bento] h1,html[data-theme=bento] h2,html[data-theme=bento] h3,html[data-theme=bento] h4{font-weight:800;letter-spacing:-.02em}
+html[data-theme=bento] .wm span{color:var(--acc2)}
+html[data-theme=bento] .hero{background:#fff;border-radius:28px}
+html[data-theme=bento] .hero h1{font-size:clamp(30px,8vw,44px);line-height:1}
+html[data-theme=bento] .hero small{color:var(--acc2);font-weight:700;letter-spacing:.02em}
+html[data-theme=bento] .btn{border-radius:999px;background:#1d1d1f}
+html[data-theme=bento] .btn.ghost{background:#fff;border:0;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+html[data-theme=bento] .btn.wa{background:#1d1d1f}
+html[data-theme=bento] .chip{border:0;background:#fff}
+html[data-theme=bento] .chip.on{background:#1d1d1f;color:#fff}
+html[data-theme=bento] .pc{border:0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+html[data-theme=bento] .pc .im{margin:8px 8px 0;border-radius:16px;background:#f5f5f7}
+html[data-theme=bento] .tag{background:var(--acc2);border-radius:999px}
+html[data-theme=bento] :is(.card,.again,.pinfo,.rev){border:0;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+html[data-theme=bento] .custom{background:#fff;border:0}
+html[data-theme=bento] .st,html[data-theme=bento] .kpi>div{background:#fff;border-radius:18px}
+html[data-theme=bento] .today{background:#1d1d1f;border-radius:26px}
+html[data-theme=bento] .today .kpi>div{background:#2c2c2e}
+html[data-theme=bento] .offer{background:var(--acc2);border-radius:20px}
+html[data-theme=bento] .offer span{color:#fff}
+html[data-theme=bento] .combo{background:#1d1d1f;color:#fff;border:0;border-radius:24px}
+html[data-theme=bento] .combo .mut{color:#c7c7cc}
+html[data-theme=bento] input,html[data-theme=bento] select,html[data-theme=bento] textarea{background:#fff;border-radius:14px}
+html[data-theme=bento] .sheet{background:#f5f5f7}
+html[data-theme=bento] .x,html[data-theme=bento] .qty button{background:#fff;border:0;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+html[data-theme=bento] .bar{background:linear-gradient(180deg,rgba(245,245,247,0),#f5f5f7 35%)}
+html[data-theme=bento] .trust b{color:var(--acc2)}
+/* theme picker */
+.thpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:10px}
+.thpick label{margin:0;display:flex;flex-direction:column;gap:6px;padding:10px;border:1.5px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;text-transform:none;letter-spacing:0;font-size:13px;color:var(--ink)}
+.thpick input{position:absolute;opacity:0;width:1px;height:1px}
+.thpick label:has(input:checked){outline:3px solid var(--acc2);outline-offset:1px}
+.thpick .sw2{display:flex;height:22px;border-radius:6px;overflow:hidden;border:1px solid rgba(0,0,0,.15)}
+.thpick .sw2 i{flex:1}
