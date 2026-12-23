@@ -257,3 +257,88 @@ label.chk input{width:20px;height:20px;flex:none;accent-color:var(--acc2)}
 .mv2 .x{width:32px;height:32px}
 .mv2 .x:disabled{opacity:.3}
 .zrow{display:grid;gap:6px;margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:10px}
+/* ===== Theme: Brutal grid ===== */
+html[data-theme=brutal]{--ink:#111;--ink2:#3a3a3a;--ink3:#6b6b6b;--line:#111;--bg:#f4f1ea;--soft:#ffffff;--soft2:#ebe5d8;--acc:#111;--acc2:#2f5bff;--accsoft:#e3e9ff;--pink:#ff5a5a;--ok:#0b6b3a;--oksoft:#d8f7e3;--serif:"Archivo Black","Arial Black",Impact,sans-serif;--sans:"Inter",system-ui,sans-serif;--r:0px;--y:#ffd400;--blue:#2f5bff;--sh:3px 3px 0 #111}
+html[data-theme=brutal],html[data-theme=brutal] body{background:var(--bg)}
+html[data-theme=brutal] :is(.pc,.card,.st,.kpi>div,.again,.custom,.pinfo,.refbox,.rev,.gal,.ph,.prev,.line,.sum,.seg label,.th,.cbi,.cbi .ci,.zrow,.tiers span,.offer,.today,.hero,.combo,.qty button,.x,.wish,.badge,.tag,.chip,.hbtn,.btn,input,select,textarea,.sheet,.toast,.alert,.meter,.cnt,.fonts button,.sw button,.gnav,.pc .im,.rev img,.pt,.qr,.code,.dot,#busy,.fwa){border-radius:0!important}
+html[data-theme=brutal] h1,html[data-theme=brutal] h2,html[data-theme=brutal] h3,html[data-theme=brutal] h4{font-weight:400;letter-spacing:.01em}
+html[data-theme=brutal] header{background:var(--bg);backdrop-filter:none;border-bottom:2.5px solid #111}
+html[data-theme=brutal] .wm{font-size:21px;text-transform:uppercase;letter-spacing:.02em}
+html[data-theme=brutal] .wm span{color:#111;background:var(--y);padding:0 5px;margin-left:2px;border:2px solid #111}
+html[data-theme=brutal] .hbtn{border:2px solid #111;background:#fff;box-shadow:2px 2px 0 #111;font-weight:700}
+html[data-theme=brutal] .dot{background:var(--pink);color:#111;border:2px solid #111}
+html[data-theme=brutal] .hero{background:var(--blue);border:2.5px solid #111;box-shadow:6px 6px 0 #111;margin:18px 6px 16px 0}
+html[data-theme=brutal] .hero small,html[data-theme=brutal] .hero p{color:#fff}
+html[data-theme=brutal] .hero small{display:inline-block;background:#111;color:var(--y);padding:3px 8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+html[data-theme=brutal] .hero h1{color:#fff;text-transform:uppercase;line-height:1.02;text-shadow:3px 3px 0 #111}
+html[data-theme=brutal] .hero .pic{border-left:2.5px solid #111}
+html[data-theme=brutal] .btn{background:var(--y);color:#111;border:2px solid #111;box-shadow:var(--sh);font-weight:800;transition:transform .08s,box-shadow .08s}
+html[data-theme=brutal] .btn:active{transform:translate(3px,3px);box-shadow:none}
+html[data-theme=brutal] .btn.ghost{background:#fff;color:#111}
+html[data-theme=brutal] .btn.soft{background:var(--accsoft);color:#111}
+html[data-theme=brutal] .btn.wa{background:#25d366;color:#111}
+html[data-theme=brutal] .btn.red{background:var(--pink);color:#111}
+html[data-theme=brutal] .btn.pink{background:#ff8fd8;color:#111}
+html[data-theme=brutal] input,html[data-theme=brutal] select,html[data-theme=brutal] textarea{border:2px solid #111;background:#fff}
+html[data-theme=brutal] input:focus,html[data-theme=brutal] select:focus,html[data-theme=brutal] textarea:focus{border-color:#111;box-shadow:3px 3px 0 var(--blue)}
+html[data-theme=brutal] label{color:#111;font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.06em}
+html[data-theme=brutal] label.chk{text-transform:none;font-size:14px;letter-spacing:0;font-weight:500}
+html[data-theme=brutal] .trust{border-top:2.5px solid #111;border-bottom:2.5px solid #111;background:var(--y);padding:9px 12px;margin:0 -16px;color:#111}
+html[data-theme=brutal] .sec h2{text-transform:uppercase;font-size:22px}
+html[data-theme=brutal] .chip{border:2px solid #111;background:#fff;color:#111;font-weight:700}
+html[data-theme=brutal] .chip.on{background:#111;color:var(--y);border-color:#111}
+html[data-theme=brutal] .pc{background:#fff;border:2.5px solid #111;box-shadow:4px 4px 0 #111}
+html[data-theme=brutal] .pc .im{background:var(--soft2);border-bottom:2.5px solid #111}
+html[data-theme=brutal] .pc h3{font-family:var(--sans);font-weight:800;font-size:14px}
+html[data-theme=brutal] .pr{color:#111;font-weight:800}
+html[data-theme=brutal] .pr s{color:var(--ink3)}
+html[data-theme=brutal] .tag{border:2px solid #111;background:#fff;color:#111;font-weight:800;text-transform:uppercase;font-size:10.5px}
+html[data-theme=brutal] .tag.Sale{background:var(--pink)}
+html[data-theme=brutal] .tag.Bestseller{background:var(--y)}
+html[data-theme=brutal] .tag.New,html[data-theme=brutal] .tag.Combo{background:#7ef0b0}
+html[data-theme=brutal] .cnt{border:2px solid #111;background:#fff;color:#111}
+html[data-theme=brutal] .wish{border:2px solid #111;background:#fff;color:#111}
+html[data-theme=brutal] .wish.on{background:var(--pink);color:#111}
+html[data-theme=brutal] .offer{background:#111;color:var(--y);border:2.5px solid #111;box-shadow:4px 4px 0 var(--pink)}
+html[data-theme=brutal] .offer span{color:#fff}
+html[data-theme=brutal] .combo{background:var(--y);color:#111;border:2.5px dashed #111;box-shadow:4px 4px 0 #111}
+html[data-theme=brutal] .again,html[data-theme=brutal] .custom{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html[data-theme=brutal] .custom{background:#ffd6f2}
+html[data-theme=brutal] .rev{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html[data-theme=brutal] .pinfo,html[data-theme=brutal] .refbox{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff;color:#111}
+html[data-theme=brutal] .refbox{background:var(--accsoft)}
+html[data-theme=brutal] .refbox .code{border:2px solid #111;background:var(--y);color:#111}
+html[data-theme=brutal] footer{border-top:2.5px solid #111;margin-top:30px}
+html[data-theme=brutal] .fwa{border:2.5px solid #111;box-shadow:3px 3px 0 #111}
+html[data-theme=brutal] .bar{background:var(--bg);border-top:2.5px solid #111}
+html[data-theme=brutal] .sheet{border:2.5px solid #111;border-bottom:0;background:var(--bg)}
+html[data-theme=brutal] .x{border:2px solid #111;background:#fff;color:#111}
+html[data-theme=brutal] .gal,html[data-theme=brutal] .ph,html[data-theme=brutal] .prev{border:2.5px solid #111;background:#fff}
+html[data-theme=brutal] .gnav{border:2px solid #111;background:#fff;color:#111}
+html[data-theme=brutal] .sw button{border:2px solid #111}
+html[data-theme=brutal] .sw button.on{box-shadow:3px 3px 0 #111;outline:none}
+html[data-theme=brutal] .fonts button{border:2px solid #111}
+html[data-theme=brutal] .fonts button.on{background:var(--y);color:#111;box-shadow:3px 3px 0 #111}
+html[data-theme=brutal] .qty button{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .seg label{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .seg label:has(input:checked){background:var(--y);box-shadow:3px 3px 0 #111}
+html[data-theme=brutal] .sum{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .line{border-bottom:2px solid #111}
+html[data-theme=brutal] .tiers span{border:2px solid #111;background:#7ef0b0;color:#111}
+html[data-theme=brutal] .cbi{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .cbi.on{background:var(--y);box-shadow:3px 3px 0 #111}
+html[data-theme=brutal] .card{border:2.5px solid #111;box-shadow:4px 4px 0 #111;background:#fff}
+html[data-theme=brutal] .card.new{background:#fff6c2}
+html[data-theme=brutal] .st,html[data-theme=brutal] .kpi>div{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .today{background:var(--blue);border:2.5px solid #111;box-shadow:5px 5px 0 #111}
+html[data-theme=brutal] .today .kpi>div{background:#fff;color:#111}
+html[data-theme=brutal] .today .kpi span{color:#3a3a3a}
+html[data-theme=brutal] .today .kpi b{color:#111}
+html[data-theme=brutal] .today .th2 .mut{color:#fff}
+html[data-theme=brutal] .badge{border:1.5px solid #111;font-weight:800}
+html[data-theme=brutal] .alert{border:2px solid #111}
+html[data-theme=brutal] .toast{border:2px solid #111;background:#111;color:var(--y);box-shadow:3px 3px 0 var(--pink)}
+html[data-theme=brutal] .steps li.done i,html[data-theme=brutal] .steps li.now i{background:var(--blue);border-color:#111}
+html[data-theme=brutal] .steps i{border:2px solid #111;border-radius:0}
+html[data-theme=brutal] .meter{border:2px solid #111;background:#fff}
+html[data-theme=brutal] .sum{padding:10px 12px}
