@@ -1,4 +1,4 @@
-var C="pa-v1";var SHELL=["/","/index.html","/style.css","/app.min.js","/icon-192.png"];
+var C="pa-v2";var SHELL=["/","/index.html","/style.css","/app.js","/catalog.js","/icon-192.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(SHELL)}));self.skipWaiting()});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C}).map(function(x){return caches.delete(x)}))}));self.clients.claim()});
 self.addEventListener("fetch",function(e){var u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;
