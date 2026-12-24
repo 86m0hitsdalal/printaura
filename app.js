@@ -435,7 +435,7 @@ function rpc(fn,args){return withTimeout(fetch(SB+"/rest/v1/rpc/"+fn,{method:"PO
 /* ---------- images ---------- */
 var IMGS={};
 function isId(i){return /^[0-9a-f-]{36}$/.test(i||"")}
-function imgSrc(id){var d=IMGS[id];return d&&d.indexOf("data:image/")===0?d:""}
+function imgSrc(id){if(id&&id.indexOf("data:image/")===0)return id;var d=IMGS[id];return d&&d.indexOf("data:image/")===0?d:""}
 function fetchImages(ids){var need=ids.filter(function(i){return isId(i)&&!IMGS[i]});need=need.filter(function(v,i){return need.indexOf(v)===i});
  if(!need.length)return Promise.resolve();
  var parts=[];for(var i=0;i<need.length;i+=25)parts.push(need.slice(i,i+25));
@@ -738,7 +738,12 @@ document.addEventListener("change",function(e){
 /* ---------- start ---------- */
 function loadShop(){failed=false;loaded=false;render();
  Promise.all([get("pa_config?id=eq.1&select=*"),get("pa_products?select=*&order=sort.asc,updated_at.asc"),get("pa_reviews?select=*&order=created_at.desc&limit=12")]).then(function(r){
-  CFG=Object.assign(CFG,r[0][0]||{});applyTheme(CFG.theme);PRODUCTS=r[1];REVIEWS=r[2];var ids=[CFG.hero_image];PRODUCTS.forEach(function(p){ids=ids.concat(p.images||[])});REVIEWS.forEach(function(x){ids.push(x.image)});
+  CFG=Object.assign(CFG,r[0][0]||{});applyTheme(CFG.theme);PRODUCTS=r[1];
+  var CAT=window.PA_CATALOG||{};if(!CFG.wa&&CAT.wa)CFG.wa=CAT.wa;
+  (CAT.cats||[]).forEach(function(c){CFG.cats=CFG.cats||[];if(CFG.cats.indexOf(c)<0)CFG.cats.push(c)});
+  (CAT.products||[]).forEach(function(sp){var ex=null;PRODUCTS.forEach(function(p){if(p.id===sp.id||String(p.name).toLowerCase()===String(sp.name).toLowerCase())ex=p});
+   if(ex){["cat","descr","price","old_price","tag","variants","need_model","text_label","preview"].forEach(function(k){if(sp[k]!==""&&sp[k]!=null&&!(Array.isArray(sp[k])&&!sp[k].length))ex[k]=sp[k]});if(!(ex.images||[]).length&&sp.images)ex.images=sp.images}
+   else PRODUCTS.push(sp)});REVIEWS=r[2];var ids=[CFG.hero_image];PRODUCTS.forEach(function(p){ids=ids.concat(p.images||[])});REVIEWS.forEach(function(x){ids.push(x.image)});
   loaded=true;render();return fetchImages(ids)}).then(function(){if(mode==="shop")render();var m=/^#p=(.+)$/.exec(location.hash),rv=/^#review=([0-9A-Fa-f]{6})$/.exec(location.hash);if(m&&mode==="shop")openProduct(decodeURIComponent(m[1]));else if(rv&&mode==="shop")reviewSheet(rv[1].toUpperCase())}).catch(function(){loaded=true;failed=true;render()})}
 loadShop();
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(function(){});
