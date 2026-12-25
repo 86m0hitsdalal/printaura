@@ -421,3 +421,95 @@ html[data-theme=bento] .trust b{color:var(--acc2)}
 .thpick label:has(input:checked){outline:3px solid var(--acc2);outline-offset:1px}
 .thpick .sw2{display:flex;height:22px;border-radius:6px;overflow:hidden;border:1px solid rgba(0,0,0,.15)}
 .thpick .sw2 i{flex:1}
+
+/* ===== 3D particle hero (Forge + Ink) ===== */
+.hero.fx{position:relative;display:block;overflow:hidden}
+.hero.fx .h3d{height:290px;position:relative;touch-action:pan-y;cursor:grab}
+.hero.fx .h3d canvas{display:block;width:100%;height:100%}
+.hero.fx.nofx .h3d{display:none}
+.hvar{display:flex;gap:7px;padding:0 16px;margin-top:-6px;position:relative;z-index:2}
+.hvar button{flex:1;padding:9px 4px;border-radius:12px;font-size:12px;font-weight:600;transition:.35s}
+.hfield{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:16px;padding:12px 0;border-bottom:1.5px solid currentColor;text-align:left;font:italic 400 17px "Fraunces",Georgia,serif;cursor:pointer}
+.hfield span{min-height:1.2em}
+.hfield span:after{content:"";display:inline-block;width:1.5px;height:1em;background:currentColor;margin-left:2px;vertical-align:-2px;animation:fxbl 1s steps(1) infinite}
+@keyframes fxbl{50%{opacity:0}}
+.hfield b{font:600 18px var(--sans);font-style:normal}
+
+/* ===== Theme: Particle Forge ===== */
+html[data-theme=forge]{--ink:#eafcff;--ink2:#9cc7d1;--ink3:#6a96a2;--line:rgba(127,233,255,.16);--bg:#020304;--soft:#0b161b;--soft2:#10222a;--acc:#eafcff;--acc2:#3fd8ff;--accsoft:rgba(63,216,255,.16);--pink:#3fd8ff;--ok:#39e6a8;--oksoft:rgba(57,230,168,.12);--warn:#ffc86b;--warnsoft:rgba(255,200,107,.12);--bad:#ff7b7b;--badsoft:rgba(255,123,123,.12);
+ --serif:"Unbounded","Space Grotesk",sans-serif;--sans:"Space Grotesk","Inter",system-ui,sans-serif;--r:18px;color-scheme:dark}
+html[data-theme=forge] body{background:radial-gradient(70% 40% at 50% 0%,rgba(63,216,255,.12),transparent 70%),#020304;background-attachment:fixed}
+html[data-theme=forge] header{background:rgba(2,3,4,.82);border-bottom:1px solid var(--line)}
+html[data-theme=forge] .wm{font-family:"Unbounded",sans-serif;font-size:19px;font-weight:700}
+html[data-theme=forge] h1,html[data-theme=forge] h2,html[data-theme=forge] h3,html[data-theme=forge] h4{font-weight:700;letter-spacing:-.01em}
+html[data-theme=forge] :is(.pc,.rev,.sheet,.card,.again,.custom,.cbi,.pinfo,.fonts button,.btn.ghost,.btn.red,input,select,textarea,.steps i,.refbox .code,.tabs,.thpick label,.tag.Out,#zoom .x,.x,.qty button,.seg label,.hbtn,.chip,.prev,.ph){background:#0a1418;color:var(--ink);border-color:var(--line)}
+html[data-theme=forge] .sheet{background:#071014;border:1px solid var(--line);border-bottom:0}
+html[data-theme=forge] .btn{background:#eafcff;color:#02161c;border-radius:14px}
+html[data-theme=forge] .btn.ghost,html[data-theme=forge] .btn.soft{color:var(--ink)}
+html[data-theme=forge] .btn.wa{background:#1fae5b;color:#fff}
+html[data-theme=forge] .chip{border:1px solid var(--line)}
+html[data-theme=forge] .chip.on,html[data-theme=forge] .tag,html[data-theme=forge] .th .cv{background:#7fe9ff;color:#02161c;border-color:transparent}
+html[data-theme=forge] .tag.Out{color:var(--bad)}
+html[data-theme=forge] .pc{box-shadow:0 0 0 1px rgba(127,233,255,.05),0 18px 30px -24px rgba(63,216,255,.4)}
+html[data-theme=forge] .pc .im{background:radial-gradient(circle at 50% 60%,rgba(63,216,255,.12),transparent 70%),#08121a}
+html[data-theme=forge] .wish{background:rgba(2,3,4,.75);color:var(--ink)}
+html[data-theme=forge] .gnav{background:rgba(2,3,4,.8);color:var(--ink)}
+html[data-theme=forge] .bar{background:linear-gradient(180deg,rgba(2,3,4,0),#020304 35%)}
+html[data-theme=forge] .offer{background:linear-gradient(100deg,#0b2a33,#102e44);border:1px solid rgba(127,233,255,.25);color:var(--ink)}
+html[data-theme=forge] .today,html[data-theme=forge] .out{background:#0a1a20;border:1px solid var(--line);color:var(--ink)}
+html[data-theme=forge] .today .kpi b{color:var(--ink)}
+html[data-theme=forge] .toast{background:#eafcff;color:#02161c}
+html[data-theme=forge] .combo{background:#0a1418;border:1px solid rgba(127,233,255,.3);color:var(--ink)}
+html[data-theme=forge] .steps li.done i,html[data-theme=forge] .steps li.now i{background:#3fd8ff;border-color:#3fd8ff;color:#02161c}
+html[data-theme=forge] .trust b{color:#7fe9ff}
+html[data-theme=forge] .st,html[data-theme=forge] .kpi>div{background:#0a1418}
+html[data-theme=forge] input:focus,html[data-theme=forge] select:focus,html[data-theme=forge] textarea:focus{border-color:#3fd8ff}
+html[data-theme=forge] footer{color:var(--ink3)}
+html[data-theme=forge] .hero{background:#000;border:1px solid rgba(127,233,255,.18);border-radius:26px}
+html[data-theme=forge] .hero.fx{background:radial-gradient(80% 55% at 50% 35%,rgba(63,216,255,.14),transparent 70%),#000}
+html[data-theme=forge] .hero .tx{padding:18px 18px 20px}
+html[data-theme=forge] .hero small{font:700 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#7fe9ff}
+html[data-theme=forge] .hero h1{color:#fff;font-size:30px;line-height:1.05}
+html[data-theme=forge] .hero p{color:#9cc7d1}
+html[data-theme=forge] .hvar button{border:1px solid rgba(127,233,255,.2);color:#9cc7d1;background:rgba(10,20,24,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+html[data-theme=forge] .hvar button.on{background:rgba(127,233,255,.14);border-color:#7fe9ff;color:#fff;box-shadow:0 0 18px -4px rgba(63,216,255,.7)}
+html[data-theme=forge] .thpick label{background:#0a1418}
+
+/* ===== Theme: Ambient Ink ===== */
+html[data-theme=ink]{--ink:#17140f;--ink2:#6f675c;--ink3:#9a9186;--line:rgba(23,20,15,.14);--bg:#f3efe7;--soft:#ebe5da;--soft2:#e3dccf;--acc:#17140f;--acc2:#b5532f;--accsoft:rgba(181,83,47,.12);--pink:#b5532f;
+ --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--r:16px}
+html[data-theme=ink] header{background:rgba(243,239,231,.9);border-bottom:1px solid var(--line)}
+html[data-theme=ink] .wm{font-family:"Fraunces",Georgia,serif;font-weight:400;font-size:23px;letter-spacing:-.01em}
+html[data-theme=ink] .wm span{color:var(--ink);font-style:italic}
+html[data-theme=ink] h1,html[data-theme=ink] h2,html[data-theme=ink] h3,html[data-theme=ink] h4{font-weight:400;letter-spacing:-.02em}
+html[data-theme=ink] :is(.pc,.rev,.sheet,.card,.again,.custom,.cbi,.pinfo,.fonts button,.btn.ghost,.btn.red,input,select,textarea,.steps i,.refbox .code,.tabs,.thpick label,.x,.qty button,.hbtn,.prev,.ph){background:#faf7f1;border-color:var(--line)}
+html[data-theme=ink] .sheet{background:#f6f2ea}
+html[data-theme=ink] .btn{background:#17140f;color:#f6f2ea;border-radius:999px}
+html[data-theme=ink] .btn.ghost{color:var(--ink)}
+html[data-theme=ink] .btn.wa{background:#17140f}
+html[data-theme=ink] .chip{background:transparent;border:1px solid var(--line)}
+html[data-theme=ink] .chip.on{background:#17140f;color:#f6f2ea}
+html[data-theme=ink] .tag{background:#b5532f;border-radius:999px}
+html[data-theme=ink] .pc{border:0;background:transparent}
+html[data-theme=ink] .pc .im{border-radius:14px;background:#ebe5da}
+html[data-theme=ink] .bar{background:linear-gradient(180deg,rgba(243,239,231,0),#f3efe7 35%)}
+html[data-theme=ink] .offer{background:#b5532f;border-radius:14px}
+html[data-theme=ink] .today{background:#17140f}
+html[data-theme=ink] .combo{background:#17140f;color:#f6f2ea;border:0}
+html[data-theme=ink] .combo .mut{color:#cfc6b8}
+html[data-theme=ink] .trust b{color:#b5532f}
+html[data-theme=ink] .sec h2{font-size:26px}
+html[data-theme=ink] .hero{background:transparent;border-radius:0}
+html[data-theme=ink] .hero.fx .h3d{height:250px;margin:0 -16px}
+html[data-theme=ink] .hero .tx{padding:6px 2px 10px}
+html[data-theme=ink] .hero.fx{display:flex;flex-direction:column;padding-top:16px}
+html[data-theme=ink] .hero.fx .tx{display:contents}
+html[data-theme=ink] .hero.fx small{order:1}
+html[data-theme=ink] .hero.fx h1{order:2}
+html[data-theme=ink] .hero.fx .h3d{order:3}
+html[data-theme=ink] .hero.fx .hfield{order:4;margin-top:0}
+html[data-theme=ink] .hero.fx p{order:5;margin-top:14px}
+html[data-theme=ink] .hero.fx .btn{order:6}
+html[data-theme=ink] .hero small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-weight:500}
+html[data-theme=ink] .hero h1{font-size:clamp(40px,11vw,56px);line-height:.98;color:var(--ink);letter-spacing:-.03em}
+html[data-theme=ink] .hero p{color:var(--ink2)}
