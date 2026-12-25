@@ -119,7 +119,7 @@ function pinMsg(){var e=$("pinMsg");if(!e)return;var z=zoneFee($("cPin").value);
 
 function checkout(){
  var h='<div class="top"><h2>'+L("Your order")+'</h2><button class="x" data-a="close" aria-label="Close">×</button></div>';
- cart.forEach(function(i,k){var lt=lineTotal(i.price,i.qty,i.tiers);h+='<div class="line"><div class="t"><b>'+esc(i.name)+' × '+i.qty+(lt!==null?' · '+money(lt):'')+'</b>'+(i.size?L("Size")+': '+esc(i.size)+'<br>':'')+(i.model?L("Phone model")+': '+esc(i.model)+'<br>':'')+L("Text")+': '+esc(i.text)+' ('+esc(L(i.font||"Modern"))+')<br>'+L("Colour")+': '+esc(L(i.color))+(i.note?'<br>'+L("Note")+': '+esc(i.note):'')+((i.photos||[]).length?'<br>'+L("Photos")+': '+i.photos.length:'')+'</div><button class="rm" data-a="rm" data-k="'+k+'" aria-label="Remove '+esc(i.name)+'">×</button></div>'});
+ cart.forEach(function(i,k){var lt=lineTotal(i.price,i.qty,i.tiers);h+='<div class="line"><div class="t"><b>'+esc(i.name)+' × '+i.qty+(lt!==null?' · '+money(lt):'')+'</b>'+(i.size?L("Option")+': '+esc(i.size)+'<br>':'')+(i.model?L("Phone model")+': '+esc(i.model)+'<br>':'')+L("Text")+': '+esc(i.text)+' ('+esc(L(i.font||"Modern"))+')<br>'+L("Colour")+': '+esc(L(i.color))+(i.note?'<br>'+L("Note")+': '+esc(i.note):'')+((i.photos||[]).length?'<br>'+L("Photos")+': '+i.photos.length:'')+'</div><button class="rm" data-a="rm" data-k="'+k+'" aria-label="Remove '+esc(i.name)+'">×</button></div>'});
  var s=subtotal();
  if(s!==null)h+='<label for="cCoupon">'+L("Coupon or referral code")+'</label><div class="row" style="margin-top:0"><input id="cCoupon" value="'+esc(CO.coupon)+'" placeholder="FIRST10" style="flex:3;text-transform:uppercase"><button class="btn sm ghost" data-a="coupon" style="flex:1">'+L("Apply")+'</button></div><div class="err" id="cpErr" aria-live="polite"></div>';
  var gf=num(CFG.gift_fee)||0;
@@ -225,7 +225,7 @@ function editProd(id){
  '<label>Photos (up to '+MAXP+'). Tap ★ to make a photo the cover.</label><div class="thumbs big" id="ePh"></div><div class="row"><button class="btn sm ghost" data-a="pick" data-t="eCam">Take photo</button><button class="btn sm ghost" data-a="pick" data-t="eGal">From gallery</button></div><input type="file" id="eCam" accept="image/*" capture="environment" class="hide"><input type="file" id="eGal" accept="image/*" multiple class="hide">'+
  '<label for="eName">Name</label><input id="eName" value="'+esc(p.name)+'"><div class="row" style="margin-top:0"><div><label for="eCat">Category</label><select id="eCat">'+(A.config.cats||[]).map(function(c){return'<option'+(c===p.cat?" selected":"")+'>'+esc(c)+'</option>'}).join("")+'</select></div><div><label for="eTag">Tag</label><select id="eTag">'+TAGS.map(function(t){return'<option value="'+t+'"'+(t===(p.tag||"")?" selected":"")+'>'+(t||"No tag")+'</option>'}).join("")+'</select></div></div>'+
  '<label for="eDesc">Description</label><textarea id="eDesc" rows="2">'+esc(p.descr)+'</textarea><div class="row" style="margin-top:0"><div><label for="ePrice">Price ₹</label><input id="ePrice" inputmode="decimal" value="'+esc(p.price)+'" placeholder="Empty = on request"></div><div><label for="eOld">Old price ₹ (for Sale)</label><input id="eOld" inputmode="decimal" value="'+esc(p.old_price)+'"></div></div>'+
- '<label>Sizes (optional)</label><div class="mut">Each size has its own price. Leave empty if there is one size.</div><div id="eVar"></div><button class="btn sm ghost auto" data-a="addVar" style="margin-top:8px">+ Add size</button>'+
+ '<label>Options / designs (optional)</label><div class="mut">Each option can have its own price. Leave empty if there is only one.</div><div id="eVar"></div><button class="btn sm ghost auto" data-a="addVar" style="margin-top:8px">+ Add option</button>'+
  '<label>Bulk price (optional)</label><div class="mut">Discount when someone orders many, e.g. 10+ pcs = 10% off.</div><div id="eTier"></div><button class="btn sm ghost auto" data-a="addTier" style="margin-top:8px">+ Add bulk price</button>'+
  '<div class="row" style="margin-top:0"><div><label for="eReady">Ready in</label><input id="eReady" value="'+esc(p.ready_days||"")+'" placeholder="e.g. 2-3 days"></div><div><label for="eHrs">Print time per piece (hours)</label><input id="eHrs" inputmode="decimal" value="'+esc(+p.print_hours||"")+'" placeholder="e.g. 1.5"></div></div>'+
  '<label for="ePv">Live preview shape</label><select id="ePv">'+PREVIEWS.map(function(v){return'<option value="'+v[0]+'"'+(v[0]===(p.preview||"none")?" selected":"")+'>'+v[1]+'</option>'}).join("")+'</select>'+
@@ -327,7 +327,7 @@ function openProduct(id){
  if(p.ready_days)h+='<div class="rd" style="margin-top:4px">'+L("Ready in")+' '+esc(p.ready_days)+'</div>';
  if((p.tiers||[]).length)h+='<div class="tiers">'+p.tiers.slice().sort(function(a,b){return a.min-b.min}).map(function(t){return'<span>'+Lf("{n}+ pcs: {p}% off",{n:t.min,p:t.pct})+'</span>'}).join("")+'</div>';
  if(oos){h+='<div class="note">'+L("This item is out of stock right now. Message us on WhatsApp to know when it is back.")+'</div>';openSheet(h);drawLine();return}
- if(vs.length)h+='<label>'+L("Size")+'</label><div class="chips wrap" id="sz">'+vs.map(function(v,i){var pr=num(v.price);return'<button class="chip'+(i?"":" on")+'" data-a="size" data-s="'+esc(v.name)+'">'+esc(v.name)+(pr!==null?' · '+money(pr):'')+'</button>'}).join("")+'</div>';
+ if(vs.length)h+='<label>'+L(p.var_label||"Option")+'</label><div class="chips wrap" id="sz">'+vs.map(function(v,i){var pr=num(v.price);return'<button class="chip'+(i?"":" on")+'" data-a="size" data-s="'+esc(v.name)+'">'+esc(v.name)+(pr!==null?' · '+money(pr):'')+'</button>'}).join("")+'</div>';
  if(p.need_model)h+='<label for="fModel">'+L("Phone model")+' *</label><input id="fModel" placeholder="'+L("e.g. iPhone 17 Pro, Redmi Note 13")+'">';
  h+='<label for="fText">'+esc(p.text_label&&p.text_label!=="Text to print"?p.text_label:L("Text to print"))+' *</label><input id="fText" maxlength="40" placeholder="'+L("Type here")+'">';
  h+='<label>'+L("Font style")+'</label><div class="fonts" id="fonts">'+FONTS.map(function(f,i){return'<button class="'+(i?"":"on")+'" data-a="font" data-f="'+f[0]+'" style="font-family:'+esc(f[1])+';font-weight:'+f[2]+'">'+L(f[0])+'</button>'}).join("")+'</div>';
@@ -347,7 +347,7 @@ function subtotal(){var s=0;for(var i=0;i<cart.length;i++){var t=lineTotal(cart[
 
 
 
-function lineText(i,n){var t=n+") "+i.name+" x"+i.qty;if(i.size)t+="\n   Size: "+i.size;if(i.model)t+="\n   Phone model: "+i.model;if(i.text)t+="\n   Text: "+i.text+" ("+(i.font||"Modern")+" font)";t+="\n   Colour: "+i.color;if(i.note)t+="\n   Note: "+i.note;if(i.photoCount)t+="\n   Photos: "+i.photoCount+" (sent in the app)";return t}
+function lineText(i,n){var t=n+") "+i.name+" x"+i.qty;if(i.size)t+="\n   Option: "+i.size;if(i.model)t+="\n   Phone model: "+i.model;if(i.text)t+="\n   Text: "+i.text+" ("+(i.font||"Modern")+" font)";t+="\n   Colour: "+i.color;if(i.note)t+="\n   Note: "+i.note;if(i.photoCount)t+="\n   Photos: "+i.photoCount+" (sent in the app)";return t}
 
 function orderText(o){var t="*PrintAura order "+o.ref+"*\nName: "+o.customer+"\nPhone: "+o.phone+"\n";
  if(o.delivery==="pickup")t+="Self pickup\n";else if(o.address||o.city)t+="Address: "+[o.address,o.city,o.pincode].filter(Boolean).join(", ")+"\n";
@@ -740,10 +740,14 @@ function loadShop(){failed=false;loaded=false;render();
  Promise.all([get("pa_config?id=eq.1&select=*"),get("pa_products?select=*&order=sort.asc,updated_at.asc"),get("pa_reviews?select=*&order=created_at.desc&limit=12")]).then(function(r){
   CFG=Object.assign(CFG,r[0][0]||{});applyTheme(CFG.theme);PRODUCTS=r[1];
   var CAT=window.PA_CATALOG||{};if(!CFG.wa&&CAT.wa)CFG.wa=CAT.wa;
-  (CAT.cats||[]).forEach(function(c){CFG.cats=CFG.cats||[];if(CFG.cats.indexOf(c)<0)CFG.cats.push(c)});
+  if((CAT.cats||[]).length)CFG.cats=CAT.cats.slice();
+  var catIds={},catNames={};(CAT.products||[]).forEach(function(sp){catIds[sp.id]=1;catNames[String(sp.name).toLowerCase()]=1});
+  PRODUCTS=PRODUCTS.filter(function(p){return catIds[p.id]||catNames[String(p.name).toLowerCase()]||!/^aura\b/i.test(String(p.name||"").trim())});
   (CAT.products||[]).forEach(function(sp){var ex=null;PRODUCTS.forEach(function(p){if(p.id===sp.id||String(p.name).toLowerCase()===String(sp.name).toLowerCase())ex=p});
-   if(ex){["cat","descr","price","old_price","tag","variants","need_model","text_label","preview"].forEach(function(k){if(sp[k]!==""&&sp[k]!=null&&!(Array.isArray(sp[k])&&!sp[k].length))ex[k]=sp[k]});if(!(ex.images||[]).length&&sp.images)ex.images=sp.images}
-   else PRODUCTS.push(sp)});REVIEWS=r[2];var ids=[CFG.hero_image];PRODUCTS.forEach(function(p){ids=ids.concat(p.images||[])});REVIEWS.forEach(function(x){ids.push(x.image)});
+   if(ex){["cat","descr","price","old_price","tag","variants","need_model","text_label","preview","var_label","sort"].forEach(function(k){if(sp[k]!==""&&sp[k]!=null&&!(Array.isArray(sp[k])&&!sp[k].length))ex[k]=sp[k]});if(!(ex.images||[]).length&&sp.images)ex.images=sp.images}
+   else PRODUCTS.push(sp)});
+  var seen={};PRODUCTS=PRODUCTS.filter(function(p){var k=String(p.name).toLowerCase();if(seen[k])return false;seen[k]=1;return true});
+  PRODUCTS.sort(function(a,b){return (a.sort==null?999:a.sort)-(b.sort==null?999:b.sort)});REVIEWS=r[2];var ids=[CFG.hero_image];PRODUCTS.forEach(function(p){ids=ids.concat(p.images||[])});REVIEWS.forEach(function(x){ids.push(x.image)});
   loaded=true;render();return fetchImages(ids)}).then(function(){if(mode==="shop")render();var m=/^#p=(.+)$/.exec(location.hash),rv=/^#review=([0-9A-Fa-f]{6})$/.exec(location.hash);if(m&&mode==="shop")openProduct(decodeURIComponent(m[1]));else if(rv&&mode==="shop")reviewSheet(rv[1].toUpperCase())}).catch(function(){loaded=true;failed=true;render()})}
 loadShop();
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(function(){});
