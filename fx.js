@@ -23,6 +23,7 @@ async function init(base){
   THREE=await import(THREE_URL);
   canvas=document.createElement('canvas');canvas.className='fxc';
   try{R=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'low-power'})}catch(e){return false}
+  if(!R.getContext())return false;
   R.setPixelRatio(Math.min(devicePixelRatio,2));
   scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(30,1,1,2000);cam.position.z=170;
   grp=new THREE.Group();scene.add(grp);
@@ -82,7 +83,9 @@ function loop(){
 }
 // public: attach into a container (call after every re-render)
 export async function attach(el,m,base,cb){
-  if(!ready){if(attach.busy)return attach.busy.then(()=>attach(el,m,base,cb));attach.busy=init(base);const ok=await attach.busy;attach.busy=null;if(!ok)return;}
+  if(attach.fail)throw new Error('nogl');
+  if(!ready){if(attach.busy)return attach.busy.then(()=>attach(el,m,base,cb));attach.busy=init(base);const ok=await attach.busy;attach.busy=null;if(!ok){attach.fail=true;}}
+  if(attach.fail)throw new Error('nogl');
   onStep=cb;
   if(m!==mode||!attach.started){setMode(m);attach.started=true;morph('cloud',0,.01);setTimeout(()=>next(0),150)}
   if(canvas.parentNode!==el){el.appendChild(canvas)}
