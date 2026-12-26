@@ -4,7 +4,7 @@ let THREE,R,scene,cam,grp,pts,mat,canvas,host,io,raf=0,ready=false,visible=true;
 let N=7000,T={},curK='cloud',order=['key','plate','case'],idx=0,mixT=9,mixDur=2.4,holdT=0,mode='forge',onStep=null,manualUntil=0;
 let rx=.15,ry=0,vx=0,vy=0,drag=false,lx=0,ly=0;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const PAL={forge:{c:['#3fd8ff','#eafcff','#8a9cff'],size:2.2,ink:0,swirl:1.2},ink:{c:['#17140f','#3a3128','#b5532f'],size:2,ink:1,swirl:1.4}};
+const PAL={forge:{c:['#3fd8ff','#eafcff','#8a9cff'],size:2.2,ink:0,swirl:1.2},ink:{c:['#17140f','#3a3128','#b5532f'],size:2,ink:1,swirl:1.4},os:{c:['#ffd6f5','#ffffff','#b9a8ff'],size:2.1,ink:0,swirl:1.1},space:{c:['#ffe2c6','#ffffff','#ffb38a'],size:2.1,ink:0,swirl:1.1}};
 const VS=`attribute vec3 aStart;attribute vec3 aEnd;attribute float aRnd;
 uniform float uMix,uTime,uSize,uPix,uSwirl;varying float vA;varying vec3 vP;
 void main(){float d=aRnd*.35;float e=clamp((uMix-d)/.65,0.,1.);e=e*e*(3.-2.*e);

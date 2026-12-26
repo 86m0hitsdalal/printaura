@@ -513,3 +513,80 @@ html[data-theme=ink] .hero.fx .btn{order:6}
 html[data-theme=ink] .hero small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-weight:500}
 html[data-theme=ink] .hero h1{font-size:clamp(40px,11vw,56px);line-height:.98;color:var(--ink);letter-spacing:-.03em}
 html[data-theme=ink] .hero p{color:var(--ink2)}
+
+/* ===== Theme: PrintAura OS (bento widgets) ===== */
+html[data-theme=os]{--ink:#ffffff;--ink2:rgba(255,255,255,.74);--ink3:rgba(255,255,255,.55);--line:rgba(255,255,255,.18);--bg:#1b1f4b;--soft:rgba(255,255,255,.08);--soft2:rgba(255,255,255,.12);--acc:#ffffff;--acc2:#ff8fd0;--accsoft:rgba(255,143,208,.16);--pink:#ff8fd0;--ok:#3ff0a8;--oksoft:rgba(63,240,168,.14);--warn:#ffd36b;--warnsoft:rgba(255,211,107,.14);--bad:#ff8a8a;--badsoft:rgba(255,138,138,.14);
+ --serif:"Space Grotesk","Inter",sans-serif;--sans:"Space Grotesk","Inter",system-ui,sans-serif;--r:24px;color-scheme:dark}
+html[data-theme=os] body{background:linear-gradient(160deg,#1b1f4b,#3b1d52 55%,#5a2448);background-attachment:fixed}
+html[data-theme=os] header{background:rgba(27,31,75,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+html[data-theme=os] .wm{font-weight:700;font-size:20px;letter-spacing:-.02em}
+html[data-theme=os] h1,html[data-theme=os] h2,html[data-theme=os] h3{font-weight:700;letter-spacing:-.02em}
+html[data-theme=os] :is(.pc,.rev,.card,.again,.custom,.cbi,.pinfo,.fonts button,.btn.ghost,.btn.red,input,select,textarea,.steps i,.refbox .code,.tabs,.thpick label,.tag.Out,#zoom .x,.x,.qty button,.seg label,.hbtn,.chip,.prev,.ph,.st,.kpi>div,.today,.out,.combo,.offer){background:rgba(255,255,255,.1);color:var(--ink);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+html[data-theme=os] .sheet{background:#2a2455;color:var(--ink);border:1px solid var(--line)}
+html[data-theme=os] .btn{background:#fff;color:#1b1f4b;border-radius:16px}
+html[data-theme=os] .btn.ghost,html[data-theme=os] .btn.soft{color:var(--ink)}
+html[data-theme=os] .btn.wa{background:#1fae5b;color:#fff}
+html[data-theme=os] .chip.on,html[data-theme=os] .tag{background:#fff;color:#1b1f4b;border-color:transparent}
+html[data-theme=os] .tag.Out{color:var(--bad)}
+html[data-theme=os] .pc{border-radius:24px}
+html[data-theme=os] .pc .im{background:rgba(255,255,255,.06)}
+html[data-theme=os] .wish,html[data-theme=os] .gnav{background:rgba(27,31,75,.6);color:#fff}
+html[data-theme=os] .bar{background:linear-gradient(180deg,rgba(59,29,82,0),rgba(59,29,82,.92) 40%)}
+html[data-theme=os] .toast{background:#fff;color:#1b1f4b}
+html[data-theme=os] .trust b{color:#ffd6f5}
+html[data-theme=os] .steps li.done i,html[data-theme=os] .steps li.now i{background:#ff8fd0;border-color:#ff8fd0;color:#1b1f4b}
+html[data-theme=os] option{background:#2a2455}
+html[data-theme=os] .hero.fx{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:none;border:0;padding:0;overflow:visible}
+html[data-theme=os] .hero.fx .w{border-radius:26px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);position:relative;overflow:hidden;color:#fff;text-align:left}
+html[data-theme=os] .hero.fx .wbig{grid-column:span 2;padding:14px 0 14px;background:rgba(255,255,255,.06);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-theme=os] .hero.fx .wl{display:block;font:700 10px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;color:rgba(255,255,255,.65);text-transform:uppercase}
+html[data-theme=os] .hero.fx .wbig .wl{padding:0 16px}
+html[data-theme=os] .hero.fx .h3d{height:240px}
+html[data-theme=os] .hvar button{border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.8);background:rgba(255,255,255,.06)}
+html[data-theme=os] .hvar button.on{background:#fff;color:#1b1f4b}
+html[data-theme=os] .hero.fx .wmini{padding:14px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;font:inherit}
+html[data-theme=os] .hero.fx .wmini b{font-size:16px;line-height:1.2}
+html[data-theme=os] .hero.fx .wmini span{position:absolute;right:14px;bottom:12px;font-size:18px}
+html[data-theme=os] .hero.fx .tx.w{grid-column:span 2;padding:18px}
+html[data-theme=os] .hero small{color:rgba(255,255,255,.7)}
+html[data-theme=os] .hero h1{color:#fff}
+html[data-theme=os] .hero p{color:rgba(255,255,255,.75)}
+
+/* ===== Theme: Aura Spatial (floating windows) ===== */
+html[data-theme=space]{--ink:#fff7f0;--ink2:rgba(255,240,228,.76);--ink3:rgba(255,240,228,.55);--line:rgba(255,255,255,.2);--bg:#2a201b;--soft:rgba(255,255,255,.08);--soft2:rgba(255,255,255,.12);--acc:#fff7f0;--acc2:#ffc9a0;--accsoft:rgba(255,201,160,.16);--pink:#ffc9a0;--ok:#9ff0c6;--oksoft:rgba(159,240,198,.14);--warn:#ffd88a;--warnsoft:rgba(255,216,138,.14);--bad:#ff9d8a;--badsoft:rgba(255,157,138,.14);
+ --serif:"Space Grotesk","Inter",sans-serif;--sans:"Space Grotesk","Inter",system-ui,sans-serif;--r:28px;color-scheme:dark}
+html[data-theme=space] body{background:radial-gradient(60% 40% at 30% 10%,rgba(255,210,160,.35),transparent 70%),linear-gradient(170deg,#4a3a30,#2a201b 55%,#1a1411);background-attachment:fixed}
+html[data-theme=space] header{background:rgba(42,32,27,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+html[data-theme=space] .wm{font-weight:700;font-size:20px}
+html[data-theme=space] h1,html[data-theme=space] h2,html[data-theme=space] h3{font-weight:700;letter-spacing:-.02em}
+html[data-theme=space] :is(.pc,.rev,.card,.again,.custom,.cbi,.pinfo,.fonts button,.btn.ghost,.btn.red,input,select,textarea,.steps i,.refbox .code,.tabs,.thpick label,.tag.Out,#zoom .x,.x,.qty button,.seg label,.hbtn,.chip,.prev,.ph,.st,.kpi>div,.today,.out,.combo,.offer){background:rgba(255,255,255,.1);color:var(--ink);border:1px solid var(--line);backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+html[data-theme=space] .sheet{background:#3a2d26;color:var(--ink);border:1px solid var(--line)}
+html[data-theme=space] .btn{background:rgba(255,255,255,.92);color:#241a14;border-radius:999px}
+html[data-theme=space] .btn.ghost,html[data-theme=space] .btn.soft{color:var(--ink)}
+html[data-theme=space] .btn.wa{background:#1fae5b;color:#fff}
+html[data-theme=space] .chip{border-radius:999px}
+html[data-theme=space] .chip.on,html[data-theme=space] .tag{background:#fff7f0;color:#241a14;border-color:transparent}
+html[data-theme=space] .tag.Out{color:var(--bad)}
+html[data-theme=space] .pc .im{background:rgba(255,255,255,.06)}
+html[data-theme=space] .wish,html[data-theme=space] .gnav{background:rgba(42,32,27,.6);color:#fff}
+html[data-theme=space] .bar{background:linear-gradient(180deg,rgba(26,20,17,0),rgba(26,20,17,.92) 40%)}
+html[data-theme=space] .toast{background:#fff7f0;color:#241a14}
+html[data-theme=space] .trust b{color:#ffc9a0}
+html[data-theme=space] .steps li.done i,html[data-theme=space] .steps li.now i{background:#ffc9a0;border-color:#ffc9a0;color:#241a14}
+html[data-theme=space] option{background:#3a2d26}
+html[data-theme=space] .hero.fx{background:none;border:0;overflow:visible;perspective:700px;padding-top:6px}
+html[data-theme=space] .world{position:relative;height:390px;transform-style:preserve-3d}
+html[data-theme=space] .win{position:absolute;border-radius:28px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(22px) saturate(1.3);-webkit-backdrop-filter:blur(22px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 30px 60px -20px rgba(0,0,0,.6);color:#fff}
+html[data-theme=space] .win small{display:block;font-size:11px;color:rgba(255,255,255,.7)}
+html[data-theme=space] .win b{font-size:15px}
+html[data-theme=space] .wmain{left:8%;right:8%;top:48px;height:270px;background:rgba(255,255,255,.07);backdrop-filter:none;-webkit-backdrop-filter:none}
+html[data-theme=space] .wmain .h3d{height:100%}
+html[data-theme=space] .side1{left:0;top:0;padding:11px 14px;transform:translateZ(60px) rotateY(14deg);z-index:2}
+html[data-theme=space] .side2{right:0;top:246px;padding:11px 14px;transform:translateZ(50px) rotateY(-14deg);z-index:2}
+html[data-theme=space] .world .hvar{position:absolute;left:50%;top:334px;transform:translateX(-50%) translateZ(30px);width:auto;margin:0;padding:5px;gap:4px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+html[data-theme=space] .world .hvar button{flex:0 0 auto;padding:9px 13px;border-radius:99px;color:rgba(255,255,255,.85);border:0;background:none}
+html[data-theme=space] .world .hvar button.on{background:rgba(255,255,255,.28);color:#fff}
+html[data-theme=space] .hero.fx .tx{padding:6px 4px 8px}
+html[data-theme=space] .hero h1{color:#fff7f0}
+html[data-theme=space] .hero p{color:rgba(255,240,228,.75)}
+html[data-theme=space] .hero small{color:#ffc9a0}
